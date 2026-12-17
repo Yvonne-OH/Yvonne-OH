@@ -11,6 +11,7 @@
 ## 👩💻 About Me
 - 🔭 Focus on **🌍 World Model & 🤖 Robotics & 🚗 Autonomous Driving** 
 - ⚡ Fun fact: Hardware + Algorithm = My Passion
+- 🎓 Graduated in **Robotics** from [University of Pennsylvania](https://www.upenn.edu/) &nbsp;<img src="assets/upenn-logo.png" height="26" alt="University of Pennsylvania" /> <img src="assets/robot-logo.svg" height="26" alt="Robotics" />
 
 ---
 
