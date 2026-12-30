@@ -100,10 +100,10 @@
 ```
 City           Weather      Temp   Wind   Humidity 
 -------------- ------------ ------ ------ -------- 
-Beijing        🌤         0°C   4km/h  39%      ❄️
-Shanghai       🌤         12°C  6km/h  71%      
-Wuxi           🌤         8°C   12km/h 75%      ❄️
-Philadelphia   🌤         2°C   12km/h 95%      ❄️
+Beijing        🌤         -1°C  6km/h  49%      ❄️
+Shanghai       🌤         9°C   4km/h  91%      ❄️
+Wuxi           🌤         7°C   4km/h  89%      ❄️
+Philadelphia   🌙         1°C   17km/h 88%      ❄️
 ```
 <!--WEATHER_BLOCK_END-->
 
